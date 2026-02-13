@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="finishing.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <title>LOVE IS IN THE AIR</title>
+</head>
+<body>
+
+<header>
+    <a href="#" class="logo">Anikha</a>
+
+    <nav>
+        <a href="#" class="active">Home</a>
+        <a href="#">Down Bad</a>
+        <a href="#">Why You?</a>
+        <a href="#">Contacts</a>
+    </nav>
+</header>
+
+<section class="home">
+    <div class="home-img">
+        <img src="lover.jpg" alt="lover">
+    </div>
+
+    <div class="home-content">
+        <h1>Hi, It's <span>Laurence</span></h1>
+        <h3 class="typing-text"><span></span></h3>
+
+        <p>
+            From the moment we started talking, something about you felt different. You came into my life unexpectedly and made everything feel lighter.
+            You inspire me, you make me smile, and you’ve become someone special to me.
+            I want to do this the right way, with respect and pure intentions.
+            Can I court you and prove that what I feel is real?
+        </p>
+
+        <div class="social-icons">
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+        </div>
+
+       <p id="promise-message" class="promise"></p>
+<a href="#" class="btn" id="say-yes-btn">Say Yes</a>
+
+    </div>
+</section>
+
+<script>
+    
+    const sayYesBtn = document.getElementById('say-yes-btn');
+    const promiseMessage = document.getElementById('promise-message');
+
+
+    sayYesBtn.addEventListener('click', function(event) {
+        event.preventDefault(); 
+        promiseMessage.textContent = "WHY YOU? Because You make me feel safe and at peace, the one who I can share my nerdy interests with, You've shown me what it means to be seen, and OFC you are worth every inconvenience there is.❤️";
+    });
+</script>
+
+</body>
+</html>
